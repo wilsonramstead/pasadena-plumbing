@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pasadena Plumbing Inc — Plumbers in St. Petersburg &amp; Pinellas County, FL</title>
+<meta name="description" content="Pasadena Plumbing Inc — fast, gets-it-done plumbing for St. Petersburg, South Pasadena &amp; Pinellas County. Repairs, water heaters, toilets, same-day service, plus docks &amp; waterfront plumbing. 4.5 stars on Google. Call or text (727) 381-7969.">
+
+<!-- DEMO: remove noindex when site goes live -->
+<meta name="robots" content="noindex">
+
+<!-- Open Graph / social preview -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pasadena Plumbing Inc — St. Petersburg &amp; Pinellas County Plumbers">
+<meta property="og:description" content="Fast, reliable plumbing for St. Pete, South Pasadena &amp; Pinellas County — repairs, water heaters, toilets, same-day service, and docks &amp; waterfront plumbing. 4.5 stars on Google.">
+<meta property="og:url" content="https://wilsonramstead.github.io/pasadena-plumbing/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1749532125405-70950966b0e5?auto=format&fit=crop&w=1200&q=80">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pasadena Plumbing Inc — St. Petersburg &amp; Pinellas County Plumbers">
+<meta name="twitter:description" content="Fast, reliable plumbing for St. Pete, South Pasadena &amp; Pinellas County. 4.5 stars on Google. Call or text (727) 381-7969.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1749532125405-70950966b0e5?auto=format&fit=crop&w=1200&q=80">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --ink:#0A2226;
+    --deep:#0B3B44;
+    --deep2:#0E4A55;
+    --mid:#12626F;
+    --aqua:#16C4B2;
+    --aqua-dk:#0C8D80;
+    --paper:#F5F2EA;
+    --paper2:#FBF9F3;
+    --card:#FFFFFF;
+    --line:#E4DFD2;
+    --muted:#41575B;
+    --shadow:0 18px 40px -22px rgba(10,34,38,.45);
+    --shadow-sm:0 8px 22px -14px rgba(10,34,38,.4);
+    --r:16px;
+    --wrap:1140px;
+  }
+  *{box-sizing:border-box}
+  html,body{overflow-x:clip}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Figtree",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.62;
+    font-size:17px;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{font-family:"Familjen Grotesk",system-ui,sans-serif;line-height:1.1;margin:0 0 .5em;letter-spacing:-.01em;font-weight:600;overflow-wrap:break-word}
+  p{margin:0 0 1rem;overflow-wrap:break-word}
+  a{color:var(--deep2);text-decoration-color:rgba(22,196,178,.55);text-underline-offset:3px}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:22px}
+  section{position:relative}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5em;
+    font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--aqua-dk);margin:0 0 .9rem;
+  }
+  .eyebrow::before{content:"";width:26px;height:2px;background:var(--aqua);border-radius:2px}
+
+  /* ---- buttons ---- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.55em;
+    font-family:"Figtree",sans-serif;font-weight:600;font-size:1rem;
+    padding:.85em 1.35em;border-radius:999px;border:2px solid transparent;
+    cursor:pointer;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease,background .15s ease,border-color .15s ease;
+    min-width:0;
+  }
+  .btn svg{width:1.05em;height:1.05em;flex:none}
+  .btn-primary{background:var(--deep);color:#fff;box-shadow:var(--shadow-sm)}
+  .btn-primary:hover{background:var(--deep2);transform:translateY(-2px)}
+  .btn-accent{background:var(--aqua);color:var(--ink)}
+  .btn-accent:hover{background:#12b3a2;transform:translateY(-2px)}
+  .btn-ghost{background:transparent;color:var(--deep);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--aqua);color:var(--deep2)}
+  .btn-lg{padding:1em 1.7em;font-size:1.06rem}
+  a:focus-visible,.btn:focus-visible{outline:3px solid var(--aqua);outline-offset:3px}
+
+  /* ---- header ---- */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(245,242,234,.92);
+    backdrop-filter:saturate(140%) blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:14px;padding-block:12px;min-height:64px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);min-width:0}
+  .mark{
+    width:42px;height:42px;flex:none;border-radius:11px;
+    background:linear-gradient(150deg,var(--deep),var(--mid));
+    display:grid;place-items:center;box-shadow:var(--shadow-sm);
+  }
+  .mark svg{width:24px;height:24px}
+  .brand-txt{display:flex;flex-direction:column;min-width:0}
+  .brand-name{font-family:"Familjen Grotesk",sans-serif;font-weight:700;font-size:1.12rem;line-height:1.12;letter-spacing:-.01em}
+  .brand-sub{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  .bar nav{margin-left:auto;display:flex;align-items:center;gap:26px}
+  .bar nav a.lnk{font-weight:500;color:var(--ink);text-decoration:none;font-size:.97rem}
+  .bar nav a.lnk:hover{color:var(--aqua-dk)}
+  .header-cta{margin-left:auto;display:flex;gap:10px;align-items:center}
+  @media(max-width:900px){.bar nav .lnk{display:none}.header-cta{margin-left:auto}}
+
+  /* ---- hero ---- */
+  .hero{background:
+      radial-gradient(1200px 500px at 88% -10%,rgba(22,196,178,.16),transparent 60%),
+      var(--paper);
+    padding-block:56px 40px;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+  .hero-grid > *{min-width:0}
+  .hero h1{font-size:clamp(2.15rem,5.4vw,3.5rem);margin-bottom:.35em}
+  .hero h1 .hl{color:var(--mid)}
+  .lede{font-size:1.16rem;color:var(--muted);max-width:34ch}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin:1.6rem 0 1.2rem}
+  .hero-badges{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:1.2rem;font-size:.95rem;color:var(--muted)}
+  .hero-badges span{display:inline-flex;align-items:center;gap:.5em;font-weight:600}
+  .hero-badges svg{width:1.1em;height:1.1em;color:var(--aqua-dk);flex:none}
+
+  .hero-media{position:relative}
+  .hero-media .frame{
+    border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+    border:1px solid rgba(255,255,255,.6);aspect-ratio:4/4.4;
+  }
+  .hero-media img{width:100%;height:100%;object-fit:cover}
+  .rating-chip{
+    position:absolute;left:-14px;bottom:26px;background:var(--card);
+    border-radius:14px;padding:12px 16px;box-shadow:var(--shadow);
+    display:flex;align-items:center;gap:12px;border:1px solid var(--line);
+  }
+  .rating-chip .num{font-family:"Familjen Grotesk",sans-serif;font-weight:700;font-size:1.7rem;line-height:1}
+  .stars{color:#F0A93A;font-size:.95rem;letter-spacing:1px;line-height:1}
+  .rating-chip small{color:var(--muted);font-weight:600;font-size:.78rem;display:block;margin-top:2px}
+  .float-tag{
+    position:absolute;right:-10px;top:22px;background:var(--aqua);color:var(--ink);
+    font-weight:700;font-size:.92rem;padding:.6em 1em;border-radius:12px;box-shadow:var(--shadow-sm);
+    display:flex;align-items:center;gap:.5em;max-width:11.5em;line-height:1.2;
+  }
+  .float-tag svg{width:1.2em;height:1.2em;flex:none}
+
+  /* ---- wave divider ---- */
+  .wave{display:block;width:100%;height:auto;color:var(--deep)}
+
+  /* ---- trust strip ---- */
+  .assure{background:var(--deep);color:#EAF6F4;padding-block:34px}
+  .assure-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .assure-grid > div{min-width:0}
+  .assure .k{font-family:"Familjen Grotesk",sans-serif;font-weight:700;font-size:1.5rem;color:#fff;display:flex;align-items:center;gap:.4em}
+  .assure .k svg{width:1.15em;height:1.15em;color:var(--aqua);flex:none}
+  .assure .v{color:#B7D6D2;font-size:.95rem;margin:0}
+
+  /* ---- sections ---- */
+  .band{padding-block:74px}
+  .band.alt{background:var(--paper2)}
+  .sec-head{max-width:660px;margin-bottom:38px}
+  .sec-head h2{font-size:clamp(1.8rem,3.6vw,2.5rem)}
+  .sec-head p{color:var(--muted);font-size:1.08rem;margin:0}
+
+  /* ---- services ---- */
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .svc-grid > *{min-width:0}
+  .svc{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+    padding:26px 24px;box-shadow:var(--shadow-sm);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+  }
+  .svc:hover{transform:translateY(-4px);border-color:rgba(22,196,178,.55);box-shadow:var(--shadow)}
+  .svc .ic{
+    width:48px;height:48px;border-radius:12px;display:grid;place-items:center;margin-bottom:14px;
+    background:rgba(22,196,178,.14);color:var(--deep);
+  }
+  .svc .ic svg{width:26px;height:26px}
+  .svc h3{font-size:1.2rem;margin-bottom:.35em}
+  .svc p{color:var(--muted);font-size:.98rem;margin:0}
+
+  /* ---- featured marine card ---- */
+  .feature{
+    position:relative;border-radius:24px;overflow:hidden;margin-top:24px;
+    min-height:340px;display:flex;align-items:flex-end;box-shadow:var(--shadow);isolation:isolate;
+  }
+  .feature img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+  .feature::after{content:"";position:absolute;inset:0;z-index:-1;
+    background:linear-gradient(90deg,rgba(9,42,48,.94) 0%,rgba(9,42,48,.7) 46%,rgba(9,42,48,.15) 100%);}
+  .feature-inner{padding:34px 32px;max-width:560px;color:#EAF6F4}
+  .feature .pill{display:inline-flex;align-items:center;gap:.5em;background:var(--aqua);color:var(--ink);
+    font-weight:700;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;padding:.45em .9em;border-radius:999px;margin-bottom:14px}
+  .feature h3{color:#fff;font-size:clamp(1.5rem,3.2vw,2rem);margin-bottom:.4em}
+  .feature p{color:#CFE6E2;margin-bottom:0;font-size:1.04rem}
+
+  /* ---- process ---- */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .steps > *{min-width:0}
+  .step{padding:6px 4px}
+  .step .n{font-family:"Familjen Grotesk",sans-serif;font-weight:700;font-size:1rem;color:var(--aqua-dk);
+    display:inline-grid;place-items:center;width:38px;height:38px;border:2px solid var(--aqua);border-radius:11px;margin-bottom:14px}
+  .step h3{font-size:1.18rem;margin-bottom:.3em}
+  .step p{color:var(--muted);margin:0;font-size:.99rem}
+
+  /* ---- reviews ---- */
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .rev-grid > *{min-width:0}
+  .rev{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px 24px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column}
+  .rev .stars{font-size:1.05rem;margin-bottom:12px}
+  .rev blockquote{margin:0 0 18px;font-size:1.04rem;color:var(--ink)}
+  .rev .who{margin-top:auto;display:flex;align-items:center;gap:12px}
+  .rev .av{width:40px;height:40px;border-radius:50%;flex:none;display:grid;place-items:center;
+    background:linear-gradient(150deg,var(--mid),var(--deep));color:#fff;font-weight:700;font-family:"Familjen Grotesk",sans-serif}
+  .rev .who b{font-weight:600;font-size:.97rem}
+  .rev .who small{color:var(--muted);display:block;font-size:.82rem}
+  .rev-note{margin-top:18px;font-size:.9rem;color:var(--muted);display:flex;align-items:center;gap:.5em}
+  .rev-note svg{width:1.05em;height:1.05em;color:var(--aqua-dk);flex:none}
+
+  /* ---- area ---- */
+  .area{position:relative;overflow:hidden;border-radius:24px;box-shadow:var(--shadow);isolation:isolate}
+  .area img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+  .area::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(9,42,48,.86),rgba(9,42,48,.78))}
+  .area-inner{padding:44px 34px;color:#EAF6F4;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+  .area-inner > *{min-width:0}
+  .area h2{color:#fff;font-size:clamp(1.7rem,3.4vw,2.3rem)}
+  .area p{color:#CFE6E2}
+  .area ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+  .area li{display:flex;align-items:center;gap:.6em;font-weight:600;color:#EAF6F4}
+  .area li svg{width:1.1em;height:1.1em;color:var(--aqua);flex:none}
+
+  /* ---- work gallery ---- */
+  .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .work-grid > *{min-width:0}
+  .work-grid figure{margin:0;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow-sm);aspect-ratio:4/3;position:relative;background:var(--deep)}
+  .work-grid img{width:100%;height:100%;object-fit:cover}
+  .ph-note{font-size:.86rem;color:var(--muted);margin-top:14px;display:flex;align-items:center;gap:.5em}
+  .ph-note svg{width:1.05em;height:1.05em;color:var(--aqua-dk);flex:none}
+
+  /* ---- CTA band ---- */
+  .cta{background:linear-gradient(150deg,var(--deep),var(--mid));color:#fff;border-radius:26px;padding:52px 40px;text-align:center;box-shadow:var(--shadow)}
+  .cta h2{color:#fff;font-size:clamp(1.8rem,3.6vw,2.6rem)}
+  .cta p{color:#C3E1DD;max-width:52ch;margin:0 auto 1.6rem;font-size:1.1rem}
+  .cta .hero-cta{justify-content:center}
+  .cta .phone-txt{margin-top:1.1rem;color:#9FCBC6;font-size:.95rem}
+  .cta .phone-txt a{color:#fff;font-weight:700}
+
+  /* ---- footer ---- */
+  footer.site{background:var(--ink);color:#AFC6C7;padding-block:52px 30px;font-size:.95rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px}
+  .foot-grid > *{min-width:0}
+  footer .brand-name{color:#fff}
+  footer h4{color:#fff;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:1em;font-family:"Figtree",sans-serif;font-weight:700}
+  footer a{color:#CFE0E1;text-decoration:none}
+  footer a:hover{color:var(--aqua)}
+  footer ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+  .foot-addr{display:flex;gap:.6em;align-items:flex-start;margin-bottom:12px}
+  .foot-addr svg{width:1.1em;height:1.1em;color:var(--aqua);flex:none;margin-top:.25em}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:22px;display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between;align-items:center;color:#87A2A3;font-size:.85rem}
+  .foot-bottom a{color:#87A2A3;text-decoration:underline;text-underline-offset:2px}
+  .foot-bottom a:hover{color:var(--aqua)}
+
+  /* ---- fade-in ---- */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+  /* ---- responsive ---- */
+  @media(max-width:860px){
+    .hero-grid{grid-template-columns:1fr;gap:34px}
+    .hero-media{max-width:460px}
+    .assure-grid{grid-template-columns:1fr 1fr;gap:26px 18px}
+    .svc-grid,.rev-grid,.steps,.work-grid{grid-template-columns:1fr 1fr}
+    .area-inner{grid-template-columns:1fr;gap:22px}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:560px){
+    body{font-size:16px}
+    .band{padding-block:52px}
+    .hero{padding-block:38px 30px}
+    .svc-grid,.rev-grid,.steps,.work-grid,.foot-grid{grid-template-columns:1fr}
+    .area ul{grid-template-columns:1fr}
+    .brand-name{white-space:normal;font-size:.95rem;line-height:1.2;max-width:11em}
+    .brand-sub{display:none}
+    .header-cta .btn span.lbl{display:none}
+    .header-cta .btn{padding:.7em .9em}
+    .cta{padding:38px 22px}
+    .rating-chip{left:0}
+    .float-tag{right:0}
+  }
+  @media(max-width:390px){
+    .mark{width:38px;height:38px}
+    .brand-name{font-size:.9rem}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Pasadena Plumbing Inc home">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s5.5 5.4 5.5 9.2A5.5 5.5 0 0 1 12 18a5.5 5.5 0 0 1-5.5-5.8C6.5 8.4 12 3 12 3Z"/><path d="M9.5 12.4a2.6 2.6 0 0 0 2.6 2.6"/></svg>
+      </span>
+      <span class="brand-txt">
+        <span class="brand-name">Pasadena Plumbing Inc</span>
+        <span class="brand-sub">St. Petersburg, FL</span>
+      </span>
+    </a>
+    <nav aria-label="Primary">
+      <a class="lnk" href="#services">Services</a>
+      <a class="lnk" href="#marine">Docks &amp; Waterfront</a>
+      <a class="lnk" href="#reviews">Reviews</a>
+      <a class="lnk" href="#area">Service Area</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-ghost" href="sms:+17273817969" aria-label="Text Pasadena Plumbing at 727 381 7969">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.4 9 9 0 0 1-3.9-.8L3 21l1.5-5.1A8.3 8.3 0 0 1 3.6 11 8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5Z"/></svg>
+        <span class="lbl">Text</span>
+      </a>
+      <a class="btn btn-primary" href="tel:+17273817969" aria-label="Call Pasadena Plumbing at 727 381 7969">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v2.5a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2 5.2 2 2 0 0 1 4 3h2.5a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L7.6 10.6a16 16 0 0 0 6 6l1.2-1.1a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2Z"/></svg>
+        <span class="lbl">(727) 381-7969</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<a id="top"></a>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy reveal">
+      <p class="eyebrow">St. Petersburg &middot; South Pasadena &middot; Pinellas County</p>
+      <h1>Plumbing that shows up <span class="hl">and gets it done.</span></h1>
+      <p class="lede">From burst pipes to water heaters to a full dock rebuild on the water — Pasadena Plumbing answers fast and finishes the job right.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary btn-lg" href="tel:+17273817969">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v2.5a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2 5.2 2 2 0 0 1 4 3h2.5a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L7.6 10.6a16 16 0 0 0 6 6l1.2-1.1a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2Z"/></svg>
+          Call (727) 381-7969
+        </a>
+        <a class="btn btn-accent btn-lg" href="sms:+17273817969">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.4 9 9 0 0 1-3.9-.8L3 21l1.5-5.1A8.3 8.3 0 0 1 3.6 11 8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5Z"/></svg>
+          Text us
+        </a>
+      </div>
+      <div class="hero-badges">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13H11l-1 9 8.5-11H12l1-9Z"/></svg> Fast, same-day response</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.6 5.6 6 .7-4.5 4 1.3 6-5.4-3-5.4 3 1.3-6-4.5-4 6-.7L12 3Z"/></svg> 4.5 stars on Google</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg> Local to Pinellas County</span>
+      </div>
+    </div>
+    <div class="hero-media reveal">
+      <div class="frame">
+        <img src="https://images.unsplash.com/photo-1749532125405-70950966b0e5?auto=format&fit=crop&w=1000&q=80" alt="Pasadena Plumbing technician repairing pipework under a bathroom fixture" width="1000" height="1100">
+      </div>
+      <div class="rating-chip" aria-label="Rated 4.5 stars from 24 Google reviews">
+        <span class="num">4.5</span>
+        <span>
+          <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+          <small>24 Google reviews</small>
+        </span>
+      </div>
+      <div class="float-tag" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        Arrived in ~2 hrs day after a holiday
+      </div>
+    </div>
+  </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 40c180 28 360 28 540 12s360-40 540-40 360 24 360 24v34H0Z"/></svg>
+
+<!-- ============ ASSURANCE STRIP ============ -->
+<section class="assure">
+  <div class="wrap assure-grid">
+    <div class="reveal">
+      <div class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13H11l-1 9 8.5-11H12l1-9Z"/></svg> Same-day</div>
+      <p class="v">Urgent calls get a fast, real response</p>
+    </div>
+    <div class="reveal">
+      <div class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.6 5.6 6 .7-4.5 4 1.3 6-5.4-3-5.4 3 1.3-6-4.5-4 6-.7L12 3Z"/></svg> 4.5&#9733;</div>
+      <p class="v">24 reviews on Google</p>
+    </div>
+    <div class="reveal">
+      <div class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V10l6-4 6 4M9 21v-6h4v6M14 10l7-4v15"/></svg> Res + Comm</div>
+      <p class="v">Homes and businesses alike</p>
+    </div>
+    <div class="reveal">
+      <div class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15h18M5 15l1.5-6h11L19 15M7 19h10M9 15v4M15 15v4"/><path d="M12 4v3"/></svg> Docks too</div>
+      <p class="v">Marine &amp; waterfront plumbing</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="band" id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">What we do</p>
+      <h2>Full-service plumbing across Pinellas</h2>
+      <p>Straightforward repairs, replacements, and installs — done fast and done right, whether it's a leaking toilet or a job out on the water.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a3.5 3.5 0 0 0-4.9 4.9l-6 6a2 2 0 1 0 2.8 2.8l6-6a3.5 3.5 0 0 0 4.9-4.9l-2.1 2.1-2.1-.7-.7-2.1 2.1-2.1Z"/></svg></div>
+        <h3>Plumbing Repairs</h3>
+        <p>Leaks, drips, low pressure, and the mystery problems — diagnosed and fixed the first trip whenever possible.</p>
+      </div>
+      <div class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3" width="12" height="18" rx="4"/><path d="M12 3v4M9 11h6M9 15h6"/></svg></div>
+        <h3>Water Heater Repair &amp; Replacement</h3>
+        <p>No hot water? We troubleshoot, repair, or swap out your water heater and get you back to hot showers same day when we can.</p>
+      </div>
+      <div class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h5v6H6zM5 10h13a0 0 0 0 1 0 0 6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6ZM9 16l-1 4M13 16l1 4"/></svg></div>
+        <h3>Toilet Repair &amp; Install</h3>
+        <p>Running, clogged, wobbling, or leaking at the base — repaired or replaced with clean, tidy work.</p>
+      </div>
+      <div class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13H11l-1 9 8.5-11H12l1-9Z"/></svg></div>
+        <h3>Same-Day &amp; Urgent Response</h3>
+        <p>When it can't wait, we move. Neighbors have had us on-site in about two hours — even on a hectic holiday week.</p>
+      </div>
+      <div class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V10l6-4 6 4v11M9 21v-5h3v5M15 10l6-4v15"/></svg></div>
+        <h3>Residential &amp; Commercial</h3>
+        <p>Single-family homes, rentals, condos, and businesses — dependable service for property managers and owners.</p>
+      </div>
+      <div class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16h18M5 16l1.4-6h11.2L19 16M7 20h10M9 16v4M15 16v4M12 4v3"/></svg></div>
+        <h3>Docks &amp; Waterfront</h3>
+        <p>A rare specialty on the Gulf side — plumbing built for docks, slips, and waterfront properties. <a href="#marine">See more &rarr;</a></p>
+      </div>
+    </div>
+
+    <!-- Featured marine card -->
+    <div class="feature reveal" id="marine">
+      <img src="https://images.unsplash.com/photo-1581913044889-436b29a52cf2?auto=format&fit=crop&w=1400&q=80" alt="Wooden dock reaching out over calm water on the Florida Gulf coast" loading="lazy" width="1400" height="700">
+      <div class="feature-inner">
+        <span class="pill"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16h18M5 16l1.4-6h11.2L19 16M12 4v3"/></svg> Rare niche</span>
+        <h3>Docks &amp; Waterfront Plumbing</h3>
+        <p>Living on the water comes with plumbing most companies won't touch. When a condo association needed a complete rebuild of their 20-slip dock, they chose Pasadena Plumbing. Slips, waterfront lines, and dock utilities — we know the salt-air side of the job.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="band alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Why homeowners &amp; managers call us back</p>
+      <h2>Simple, fast, and no runaround</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <span class="n">1</span>
+        <h3>Call or text, get a real answer</h3>
+        <p>Tell us what's going on. You'll get a straight response on timing — not a week-out runaround.</p>
+      </div>
+      <div class="step reveal">
+        <span class="n">2</span>
+        <h3>We show up fast</h3>
+        <p>Urgent work gets prioritized. Customers have had us on-site in roughly two hours during busy stretches.</p>
+      </div>
+      <div class="step reveal">
+        <span class="n">3</span>
+        <h3>It gets done right</h3>
+        <p>Clean, dependable work that holds up — the kind of job that earns the callback and the referral.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="band" id="reviews">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">In their words</p>
+      <h2>Rated 4.5 stars on Google</h2>
+      <p>A few of the reviews from neighbors and property managers around St. Petersburg.</p>
+    </div>
+    <div class="rev-grid">
+      <div class="rev reveal">
+        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <blockquote>&ldquo;They were able to get to me in about 2 hours &mdash; the day after Memorial Day was hectic, but Jeff showed up and showed OUT!! I couldn&rsquo;t have asked for better.&rdquo;</blockquote>
+        <div class="who"><span class="av" aria-hidden="true">B</span><span><b>Branda B.</b><small>Google review</small></span></div>
+      </div>
+      <div class="rev reveal">
+        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <blockquote>&ldquo;5 star service from 5 star people. Really needed someone to come out day-of and they made it work.&rdquo;</blockquote>
+        <div class="who"><span class="av" aria-hidden="true">V</span><span><b>A vacation rental manager</b><small>Google review</small></span></div>
+      </div>
+      <div class="rev reveal">
+        <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <blockquote>&ldquo;Our condo association&rsquo;s 20-slip dock had a complete rebuild and fortunately for us, chose Pasadena Plumbing.&rdquo;</blockquote>
+        <div class="who"><span class="av" aria-hidden="true">B</span><span><b>Bill V.</b><small>Google review</small></span></div>
+      </div>
+    </div>
+    <p class="rev-note reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 9 9M21 5l-9 9-3-3"/></svg> Verified 4.5-star average across 24 Google reviews.</p>
+  </div>
+</section>
+
+<!-- ============ SERVICE AREA ============ -->
+<section class="band alt" id="area">
+  <div class="wrap">
+    <div class="area reveal">
+      <img src="https://images.unsplash.com/photo-1685399906145-fe59868f8080?auto=format&fit=crop&w=1400&q=80" alt="Boats moored at a marina on the Florida Gulf coast" loading="lazy" width="1400" height="800">
+      <div class="area-inner">
+        <div>
+          <p class="eyebrow" style="color:var(--aqua)">Where we work</p>
+          <h2>Serving St. Petersburg &amp; Pinellas County</h2>
+          <p>Based on 1st Ave N in St. Pete, we cover the whole west side of the county &mdash; from waterfront condos to inland neighborhoods and everything between.</p>
+        </div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> St. Petersburg</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> South Pasadena</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Pinellas County</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Waterfront &amp; docks</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WORK GALLERY ============ -->
+<section class="band">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Our work</p>
+      <h2>The everyday jobs, done clean</h2>
+      <p>Fixtures, supply lines, and repairs across homes and businesses in the area.</p>
+    </div>
+    <div class="work-grid">
+      <figure class="reveal"><img src="https://images.unsplash.com/photo-1595428774862-a79ab68dbabb?auto=format&fit=crop&w=800&q=80" alt="Clean white ceramic sink with a polished stainless steel faucet" loading="lazy" width="800" height="600"></figure>
+      <figure class="reveal"><img src="https://images.unsplash.com/photo-1578697413954-043f88933241?auto=format&fit=crop&w=800&q=80" alt="Metal supply pipes running along a wall" loading="lazy" width="800" height="600"></figure>
+      <figure class="reveal"><img src="https://images.unsplash.com/photo-1623111771733-d3ab4d26ce41?auto=format&fit=crop&w=800&q=80" alt="Close-up of a chrome faucet with water droplets" loading="lazy" width="800" height="600"></figure>
+    </div>
+    <p class="ph-note reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg> Sample imagery &mdash; we&rsquo;ll swap in real photos of Pasadena Plumbing&rsquo;s jobs once you&rsquo;re live.</p>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="band alt">
+  <div class="wrap">
+    <div class="cta reveal">
+      <h2>Got a plumbing problem? Let&rsquo;s handle it.</h2>
+      <p>Call or text for fast service across St. Petersburg, South Pasadena, and Pinellas County &mdash; homes, businesses, and waterfront.</p>
+      <div class="hero-cta">
+        <a class="btn btn-accent btn-lg" href="tel:+17273817969">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v2.5a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2 5.2 2 2 0 0 1 4 3h2.5a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L7.6 10.6a16 16 0 0 0 6 6l1.2-1.1a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2Z"/></svg>
+          Call (727) 381-7969
+        </a>
+        <a class="btn btn-ghost btn-lg" href="sms:+17273817969" style="border-color:rgba(255,255,255,.5);color:#fff">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.4 9 9 0 0 1-3.9-.8L3 21l1.5-5.1A8.3 8.3 0 0 1 3.6 11 8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5Z"/></svg>
+          Text us
+        </a>
+      </div>
+      <p class="phone-txt">Or reach us directly at <a href="tel:+17273817969">(727) 381-7969</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brand" style="margin-bottom:16px">
+          <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s5.5 5.4 5.5 9.2A5.5 5.5 0 0 1 12 18a5.5 5.5 0 0 1-5.5-5.8C6.5 8.4 12 3 12 3Z"/><path d="M9.5 12.4a2.6 2.6 0 0 0 2.6 2.6"/></svg></span>
+          <span class="brand-txt"><span class="brand-name">Pasadena Plumbing Inc</span></span>
+        </div>
+        <p class="foot-addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg> 6961 1st Ave N,<br>St. Petersburg, FL 33710</p>
+        <p style="margin:0">4.5 &#9733; on Google &middot; 24 reviews</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+17273817969">Call (727) 381-7969</a></li>
+          <li><a href="sms:+17273817969">Text (727) 381-7969</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Plumbing repairs</a></li>
+          <li><a href="#services">Water heaters</a></li>
+          <li><a href="#services">Toilet repair</a></li>
+          <li><a href="#marine">Docks &amp; waterfront</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; 2026 Pasadena Plumbing Inc &middot; St. Petersburg, FL</span>
+      <span>Website by <a href="https://wilsoninnovations.net" target="_blank" rel="noopener">Wilson Innovations</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ LocalBusiness JSON-LD ============ -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Plumber",
+  "name":"Pasadena Plumbing Inc",
+  "image":"https://images.unsplash.com/photo-1749532125405-70950966b0e5?auto=format&fit=crop&w=1200&q=80",
+  "url":"https://wilsonramstead.github.io/pasadena-plumbing/",
+  "telephone":"+17273817969",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"6961 1st Ave N",
+    "addressLocality":"St. Petersburg",
+    "addressRegion":"FL",
+    "postalCode":"33710",
+    "addressCountry":"US"
+  },
+  "areaServed":["St. Petersburg, FL","South Pasadena, FL","Pinellas County, FL"],
+  "aggregateRating":{
+    "@type":"AggregateRating",
+    "ratingValue":"4.5",
+    "reviewCount":"24"
+  },
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Plumbing repairs"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Water heater repair and replacement"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Toilet repair and installation"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Same-day and urgent plumbing service"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Docks and waterfront plumbing"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Residential and commercial plumbing"}}
+  ]
+}
+</script>
+
+<script>
+  (function(){
+    var els = document.querySelectorAll('.reveal');
+    if(!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      els.forEach(function(e){e.classList.add('in');});
+      return;
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+      });
+    },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(e){io.observe(e);});
+  })();
+</script>
+
+</body>
+</html>
